@@ -13,7 +13,7 @@ renders panels based on the device's announced `capabilities`.
 |----------|----------|----------|
 | [mibee-eye-rs](https://github.com/xiqing85/mibee-eye-rs) (Rust, Raspberry Pi & beyond) | `static/` (rust-embed) | `make sync-rs` |
 | [mibee-eye-go](https://github.com/xiqing85/mibee-eye-go) (Go, Raspberry Pi & beyond) | `internal/web/static/` (go:embed) | `make sync-go` |
-| mibee-eye-notebook (Rust, PC-local agent) | `crates/web/static/` (include_dir!) | `make sync-notebook` |
+| [mibee-eye-hub](https://github.com/xiqing85/mibee-eye-hub) (Rust, PC-local agent) | `crates/web/static/` (include_dir!) | `make sync-hub` (`sync-notebook` kept as an alias) |
 
 ## What's inside
 
