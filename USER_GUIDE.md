@@ -47,7 +47,8 @@ top. The stream toolbar (top of the picture) carries:
 - **Snapshot** — download a JPEG of the current frame.
 - **Quality** — switch between the main stream and the low-resolution
   **sub** stream (bandwidth-saving; only on devices that advertise
-  `substream`).
+  `substream`). If the device stops serving the sub stream, the player
+  falls back to the main stream automatically.
 - **Rotate** — quarter-turn rotation on devices that expose the control.
 - **Zones** — opens the zones editor (see below; capability `zones`).
 
