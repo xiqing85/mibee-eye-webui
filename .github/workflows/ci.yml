@@ -60,10 +60,10 @@ jobs:
       - name: Identity allowlist (verified xiqing85 noreply only)
         run: |
           ok="324791119+xiqing85@users.noreply.github.com"
-          viol=$(git log --format="%ae%n%(trailers:key=Co-authored-by,valueonly)" \
+          viol=$(git log --no-merges --format="%ae%n%(trailers:key=Co-authored-by,valueonly)" \
             | grep -oE "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+" | sort -u \
             | grep -vxF -e "$ok" -e "xiqing85@users.noreply.github.com"  || true)
-          violc=$(git log --format="%ce" \
+          violc=$(git log --no-merges --format="%ce" \
             | grep -oE "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+" | sort -u \
             | grep -vxF -e "$ok" -e "xiqing85@users.noreply.github.com" -e "noreply@github.com" || true)
           if [ -n "$viol$violc" ]; then

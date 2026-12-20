@@ -55,7 +55,9 @@ smoke → Playwright walkthrough → real-device interop).
 
 - [mibee-eye-rs](https://github.com/xiqing85/mibee-eye-rs) — Rust camera service (Raspberry Pi and any Linux board with V4L2)
 - [mibee-eye-go](https://github.com/xiqing85/mibee-eye-go) — Go camera service (same mission, sibling implementation)
-- Protocol libraries powering both: [gb28181-rs](https://github.com/mickeyzzc/gb28181-rs) · [gb28181-go](https://github.com/mickeyzzc/gb28181-go) · [onvif-rs](https://github.com/mickeyzzc/onvif-rs) · [onvif-go](https://github.com/mickeyzzc/onvif-go)
+- [mibee-eye-hub](https://github.com/xiqing85/mibee-eye-hub) — PC-local webcam & microphone capture agent (Rust workspace, TLS-gated web UI)
+- [mibee-eye-thermal](https://github.com/xiqing85/mibee-eye-thermal) — thermal imaging camera, MLX90640 to GB28181/RTSP/Web (pre-alpha)
+- Protocol libraries powering the family: [gb28181-rs](https://github.com/mickeyzzc/gb28181-rs) · [gb28181-go](https://github.com/mickeyzzc/gb28181-go) · [onvif-rs](https://github.com/mickeyzzc/onvif-rs) · [onvif-go](https://github.com/mickeyzzc/onvif-go)
 
 ## 中文说明
 
